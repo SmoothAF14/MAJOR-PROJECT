@@ -1,0 +1,91 @@
+{
+  "theme": "Dark",
+  "archetype": "7 (Electric & Neon)",
+  "emotional_tone": "Futuristic, cutting-edge, authoritative, disruptive",
+  "colors": {
+    "background": "#050505",
+    "surface": "#0F1015",
+    "surface_glass": "rgba(15, 16, 21, 0.6)",
+    "primary": "#00F0FF",
+    "primary_glow": "rgba(0, 240, 255, 0.5)",
+    "success": "#39FF14",
+    "warning": "#FFB000",
+    "text_main": "#F8F9FA",
+    "text_muted": "#8A8D98",
+    "border": "rgba(0, 240, 255, 0.15)"
+  },
+  "typography": {
+    "heading_font": "Unbounded, sans-serif",
+    "body_font": "Chivo, sans-serif",
+    "mono_font": "JetBrains Mono, monospace",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter leading-none",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+    "h3": "text-xl sm:text-2xl font-semibold tracking-tight",
+    "body": "text-base leading-relaxed",
+    "labels": "text-xs font-mono uppercase tracking-[0.2em] text-[#8A8D98]",
+    "data_values": "text-2xl sm:text-3xl font-mono text-[#00F0FF]"
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous spacing for landing, dense terminal grid for dashboard",
+    "dashboard_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4",
+    "landing_grid": "grid-cols-1 md:grid-cols-12 gap-8",
+    "container_padding": "p-6 sm:p-8 lg:p-12",
+    "surface_radius": "rounded-none md:rounded-sm",
+    "surface_border": "border border-[#00F0FF]/15"
+  },
+  "surface_strategies": {
+    "dashboard_cards": {
+      "background": "bg-[#0F1015]",
+      "border": "border border-[#00F0FF]/20",
+      "style": "Retro-Futurism / Terminal Look with crisp edges",
+      "hover": "-translate-y-1 shadow-[0_0_15px_rgba(0,240,255,0.15)] border-[#00F0FF]/40 transition-all duration-300"
+    },
+    "header_nav": {
+      "background": "bg-[#050505]/70 backdrop-blur-xl backdrop-saturate-150",
+      "border": "border-b border-[#00F0FF]/10",
+      "style": "Crystal Glass"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#00F0FF] text-[#050505] font-bold font-mono tracking-wider hover:bg-[#39FF14] transition-colors shadow-[0_0_10px_rgba(0,240,255,0.4)]",
+      "secondary": "bg-transparent border border-[#00F0FF] text-[#00F0FF] font-mono hover:bg-[#00F0FF]/10 transition-colors"
+    },
+    "inputs": {
+      "style": "bg-[#050505] border border-[#00F0FF]/20 text-white font-mono focus:ring-2 focus:ring-[#00F0FF]/50 focus:border-[#00F0FF] rounded-none"
+    },
+    "charts": {
+      "recommendation": "Use Recharts with neon stroke colors (#00F0FF, #39FF14). Use black/transparent backgrounds. Add drop shadows to SVG lines for glow effect."
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "High contrast shifts. Text colors explicitly set on hover.",
+    "energy_flow": "Use Framer Motion to animate SVG dashes along a path to simulate energy transfer between nodes.",
+    "page_transitions": "Subtle fade-in with slight upward transform for elements."
+  },
+  "iconography": {
+    "library": "@phosphor-icons/react",
+    "style": "Duotone or bold to match the neon vibe. Monolinear technical icons."
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/e52a725c-644e-47a5-aced-875573cf9b7b/images/601e02ce92a49dbfcc2665923b893be6f67ac45806fc04f8a36bf527af110196.png",
+      "description": "Futuristic energy grid with glowing lines, ideal for hero section overlay.",
+      "usage": "Use as absolute background in hero section with a bg-black/60 overlay."
+    },
+    "dashboard_texture": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/e52a725c-644e-47a5-aced-875573cf9b7b/images/5464cb31d4877c2a29a17910fcadf9879213437a24ec45aa1c75720cb10e4f38.png",
+      "description": "Subtle dark texture with neon bleed for special cards.",
+      "usage": "Use in AI Insights or Wallet Balance card with high opacity overlay to preserve text readability."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install required fonts from Google Fonts: Unbounded, Chivo, JetBrains Mono.",
+    "Install icons: yarn add @phosphor-icons/react.",
+    "Use Shadcn UI for complex components, but heavily strip out default styles to match the terminal/neon aesthetic.",
+    "For the Landing page, do not use standard Shadcn cards. Use raw HTML/Tailwind to build bento grids and asymmetric layouts.",
+    "Add 'data-testid' to all interactive elements for automated testing.",
+    "Create a 'scanline' repeating-linear-gradient CSS class and apply it selectively to terminal-like data panels.",
+    "Implement the 'Tracing Beam' surface strategy on the primary Create Sell Offer/Buy Order cards using framer-motion."
+  ]
+}
